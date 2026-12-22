@@ -2,7 +2,7 @@
 
 **App:** Document My Stuff (Android and iPhone/iPad)  
 **Developer:** RENEGADE INDUSTRIES USA, LLC  
-**Contact:** sales@renegadesupplies.com
+**Contact:** help@nextstepdev.solutions
 
 You can ask us to delete your account and the sign-up information we hold about you at any time.
 
@@ -11,7 +11,7 @@ You can ask us to delete your account and the sign-up information we hold about 
 **In the app:** open **Settings** (the ⚙ button in the top-right corner) → **Delete My Account** → **Request
 Deletion**. Your email app opens with a deletion request already written; send it.
 
-**Without the app:** email **sales@renegadesupplies.com** from the email address you signed up with, with the subject
+**Without the app:** email **help@nextstepdev.solutions** from the email address you signed up with, with the subject
 **"Account deletion request — Document My Stuff"**. If you signed up with a different address, tell us which one.
 
 We will delete your information within **30 days** and reply to confirm.
@@ -45,4 +45,4 @@ such as Meta and Google.
 
 ## Questions
 
-Email sales@renegadesupplies.com. See also our [Privacy Policy](https://renegadeindustriesusa.github.io/document-my-stuff-privacy/).
+Email help@nextstepdev.solutions. See also our [Privacy Policy](https://renegadeindustriesusa.github.io/document-my-stuff-privacy/).

@@ -3,7 +3,7 @@
 **Effective date:** November 30, 2026 (previous version: October 7, 2026)  
 **Company:** RENEGADE INDUSTRIES USA, LLC ("we", "us"), which also does business
 as **Renegade Supplies**, **Oklahoma Music Expo** and **Next Step Development**  
-**Contact:** sales@renegadesupplies.com
+**Contact:** hello@nextstepdev.solutions
 
 Document My Stuff helps you document the contents of your home (rooms, items,
 photos, receipts and reports), for example for insurance. This policy explains
@@ -173,7 +173,7 @@ younger users out.
 
 **Your choice:** you can stop us sharing your information with advertising
 platforms at any time — in the app, open **Settings → Do Not Sell or Share My
-Personal Information**, or email sales@renegadesupplies.com with that subject
+Personal Information**, or email help@nextstepdev.solutions with that subject
 from the address you signed up with. On iPhone and iPad, we only share your information for this purpose if you
 allow tracking when the app asks; you can change that later in Settings →
 Privacy & Security → Tracking. On Android you can also reset or delete your
@@ -233,14 +233,14 @@ Wherever you live in the United States, you can:
 - **Not be treated differently** for using any of these rights.
 
 **How to make a request:** use the app options above, or email
-sales@renegadesupplies.com from the address you signed up with. We may ask you to
+help@nextstepdev.solutions from the address you signed up with. We may ask you to
 confirm details so we can verify the request comes from you. You may use an
 authorized agent; we may ask for proof that they act for you. We respond within
 **45 days** (we may extend once by another 45 days if needed and will tell you
 why).
 
 **Appeals:** if we decline your request, you can appeal by replying to our
-decision or emailing sales@renegadesupplies.com with the subject "Privacy
+decision or emailing help@nextstepdev.solutions with the subject "Privacy
 request appeal". We will respond within 60 days and explain our decision. If you
 are not satisfied, you may contact your state attorney general.
 
@@ -279,4 +279,4 @@ change is significant we will tell you in the app.
 
 RENEGADE INDUSTRIES USA, LLC  
 401 Hardy Dr, Edmond, OK 73013  
-sales@renegadesupplies.com
+hello@nextstepdev.solutions
