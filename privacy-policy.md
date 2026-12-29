@@ -1,8 +1,8 @@
 # Privacy Policy — Document My Stuff
 
-**Effective date:** November 30, 2026 (previous version: October 7, 2026)  
+**Effective date:** November 30, 2026  
 **Company:** RENEGADE INDUSTRIES USA, LLC ("we", "us"), which also does business
-as **Renegade Supplies**, **Oklahoma Music Expo** and **Next Step Development**  
+as **Renegade Supplies** and **Next Step Development**  
 **Contact:** hello@nextstepdev.solutions
 
 Document My Stuff helps you document the contents of your home (rooms, items,
@@ -38,7 +38,7 @@ offers, and to **advertise to you and to people like you on advertising
 platforms** (see "Sharing with advertising platforms" below).
 
 Our marketing emails may come under any of the names we do business as:
-**Renegade Supplies**, **Oklahoma Music Expo** or **Next Step Development**. They
+**Renegade Supplies** or **Next Step Development**. They
 may tell you about our own products and events, and sometimes about other
 companies' products that we think may interest you. Those emails are always sent
 by us. **We do not give your email address or other contact details to those
@@ -277,6 +277,6 @@ change is significant we will tell you in the app.
 
 ## Contact
 
-RENEGADE INDUSTRIES USA, LLC  
+Next Step Development  
 401 Hardy Dr, Edmond, OK 73013  
 hello@nextstepdev.solutions

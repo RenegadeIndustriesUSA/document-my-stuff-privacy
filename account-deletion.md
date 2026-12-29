@@ -1,7 +1,7 @@
 # Delete your Document My Stuff account
 
 **App:** Document My Stuff (Android and iPhone/iPad)  
-**Developer:** RENEGADE INDUSTRIES USA, LLC  
+**Developer:** Next Step Development  
 **Contact:** help@nextstepdev.solutions
 
 You can ask us to delete your account and the sign-up information we hold about you at any time.
@@ -23,8 +23,7 @@ The sign-up record we keep for your account:
 - email address, first and last name, phone number
 - home country, state/province and city
 - birth year and the record that you passed the age check
-- your optional answers (gender, how you heard about the app, and — if you signed up with an earlier version —
-  marital status, education and household income)
+- your optional answers (gender, how you heard about the app, and any other answers you gave at sign-up)
 - the date you signed up
 
 We also delete the other records linked to your email address: your marketing-email and advertising-sharing choices,
